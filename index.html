@@ -1,1 +1,308 @@
-<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><title>Madurai Gold SIP Dashboard</title><style>:root{--bg:#ffffff;--surface:#fafafa;--border:#e5e7eb;--border-hover:#d1d5db;--text:#111827;--muted:#6b7280;--green:#059669;--red:#dc2626;--amber:#d97706}*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}.wrap{max-width:960px;margin:0 auto;padding:32px 16px 40px}.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.span2{grid-column:span 2}.card{background:#ffffff;border:1px solid var(--border);border-radius:8px;padding:20px;transition:all 150ms ease}.card:hover{border-color:var(--border-hover);transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,0.04)}.section{margin-top:12px}.sub{font-size:12px;color:var(--muted);font-weight:600;margin-bottom:8px}.price-big{font-size:44px;font-weight:700;line-height:1.05;letter-spacing:-0.5px}.unit{font-size:15px;color:var(--muted);font-weight:500;letter-spacing:0}.meta{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);margin-top:10px;flex-wrap:wrap}.dot{width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block;flex:none}.tiny{font-size:11px;color:var(--muted);margin-top:6px;line-height:1.5}.big-num{font-size:24px;font-weight:700}.pos{color:var(--green)}.neg{color:var(--red)}.mini{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.5}.mini-green{font-size:12px;color:var(--green);font-weight:600;margin-top:6px}.chips{display:flex;gap:8px;margin:10px 0;flex-wrap:wrap}.chip{padding:4px 12px;border-radius:6px;font-size:13px;font-weight:600;height:28px;display:inline-flex;align-items:center;animation:chipPop 450ms cubic-bezier(0.34,1.56,0.64,1) both}.chip.red{color:var(--red);background:rgba(220,38,38,0.08)}.chip.amber{color:var(--amber);background:rgba(217,119,6,0.08)}.chip.green{color:var(--green);background:rgba(5,150,105,0.08)}.rationale{font-size:14px;line-height:1.5}.section-label{font-size:12px;font-weight:700;letter-spacing:0.08em;color:var(--muted);text-transform:uppercase;margin-bottom:14px}@keyframes fadeSlideUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@keyframes chipPop{0%{transform:scale(0.9);opacity:0}60%{transform:scale(1.05);opacity:1}100%{transform:scale(1);opacity:1}}.reveal{opacity:0}.reveal.in{animation:fadeSlideUp 500ms ease forwards}ol.reasons{list-style:none;counter-reset:r}ol.reasons li{position:relative;padding-left:34px;margin-bottom:14px;counter-increment:r}ol.reasons li::before{content:counter(r);position:absolute;left:0;top:1px;width:20px;height:20px;border:1px solid var(--border);border-radius:50%;font-size:11px;color:var(--muted);display:flex;align-items:center;justify-content:center}ol.reasons h4{font-size:15px;font-weight:700;margin-bottom:2px}ol.reasons p{font-size:14px;color:var(--muted);line-height:1.5}.save-line{background:rgba(5,150,105,0.08);color:var(--green);font-size:14px;font-weight:600;padding:10px 12px;border-radius:8px;margin-bottom:10px}.risk-line{font-size:13px;color:var(--amber);line-height:1.5;margin-bottom:8px}.note-muted{font-size:12px;color:var(--muted);line-height:1.5}.tabs{display:inline-flex;background:#f3f4f6;padding:4px;border-radius:8px;gap:2px;flex-wrap:wrap;margin-bottom:16px}.tabs button{padding:8px 16px;border:none;background:transparent;border-radius:6px;cursor:pointer;font-size:13px;color:var(--muted);font-weight:500;transition:all 150ms ease;font-family:inherit}.tabs button.active{background:#ffffff;box-shadow:0 1px 3px rgba(0,0,0,0.08);color:var(--text)}.tabs button:hover:not(.active){background:rgba(255,255,255,0.5)}.panel{display:none;opacity:0;transition:opacity 200ms ease}.panel.show{display:block}table.ht{width:100%;border-collapse:collapse;font-size:13px;margin-top:14px}table.ht th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:0.05em;color:var(--muted);padding:8px;border-bottom:1px solid var(--border);font-weight:600}table.ht td{padding:8px;border-bottom:1px solid var(--border);vertical-align:top}.r{text-align:right;font-variant-numeric:tabular-nums}.takeaway{font-size:13px;color:var(--green);font-weight:600;margin-top:10px;line-height:1.5}.empty{border:1px dashed var(--border);border-radius:8px;padding:28px 16px;color:var(--muted);font-size:13px;text-align:center}.legend{font-size:11px;color:var(--muted);margin-bottom:12px;line-height:1.5}.sig-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sig{border:1px solid var(--border);border-radius:8px;padding:14px;background:#ffffff;transition:all 150ms ease}.sig:hover{border-color:var(--border-hover);transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,0.04)}.sig-name{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:0.04em;font-weight:600}.sig-reading{font-size:15px;font-weight:600;margin:6px 0;line-height:1.4}.sig-impact{font-size:13px;color:#374151;line-height:1.5}.sig-impact strong{color:var(--muted);font-weight:600}.q{border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin-bottom:10px;background:#ffffff}.q:last-child{margin-bottom:0}.q-text{font-size:15px;line-height:1.5}.q-by{font-size:12px;color:var(--muted);margin-top:8px}.q-by a{color:#111827;text-decoration:underline}.q-rel{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.5}.foot{margin-top:16px;border-top:1px solid var(--border);padding-top:16px}.foot p{font-size:12px;color:var(--muted);line-height:1.6}.updated{font-size:11px;color:var(--muted);text-align:right;margin-top:12px}@media(max-width:860px){.bento{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.bento{grid-template-columns:1fr}.span2{grid-column:span 1}.sig-grid{grid-template-columns:1fr}.price-big{font-size:36px}}rect[data-date]{cursor:pointer}#pop{position:fixed;pointer-events:none;background:#111827;color:#ffffff;font-size:12px;padding:6px 10px;border-radius:6px;opacity:0;transition:opacity 120ms ease;z-index:50;white-space:nowrap}</style></head><body><div class='wrap'><section class='bento'><div class='card span2 reveal'><div class='sub'>Today's 22K gold price - Madurai</div><div class='price-big'><span data-count='11750' data-prefix='INR '>INR 11,750</span> <span class='unit'>/ gram (22K)</span></div><div class='meta'><span class='dot'></span><span style='color:var(--green);font-weight:700;'>LIVE</span><span>&middot;</span><span>Economic Times (ET Online)</span><span>&middot;</span><span>15:30 IST, 15 Dec 2026</span></div><div class='tiny'>Cross-checked across 5 same-day sources: INR 11,725-11,775/g (0.4% spread). Chennai same-state retailer quotes plus the 14-Dec Madurai print anchor the city estimate.</div></div><div class='card span2 reveal'><div class='sub'>Verdict</div><div class='chips'><span class='chip red'>WAIT</span><span class='chip amber'>MEDIUM confidence</span></div><div class='rationale'>22K is drifting INR 50/day lower; buying around Dec 17 saves about INR 50 before the Dec 25 deadline.</div></div><div class='card reveal'><div class='sub'>vs Yesterday</div><div class='big-num pos'><span data-count='-25' data-fmt='delta' data-prefix='INR '>-INR 25</span></div><div class='mini'>-0.21% vs 14 Dec (INR 11,775/g)</div></div><div class='card reveal'><div class='sub'>vs Last Week</div><div class='big-num pos'><span data-count='-305' data-fmt='delta' data-prefix='INR '>-INR 305</span></div><div class='mini'>-2.53% vs 8 Dec (INR 12,055/g) &middot; reference interpolated from city prints</div></div><div class='card reveal'><div class='sub'>SIP window</div><div class='big-num'><span data-count='10' data-suffix=' days left'>10 days left</span></div><div class='mini'>Deadline: 25 Dec &middot; Window: 15-25 Dec 2026</div></div><div class='card reveal'><div class='sub'>Best day</div><div class='big-num'>17 Dec</div><div class='mini-green'>Save ~INR 50 (~0.0055 g)</div></div></section><section class='card section reveal'><div class='section-label'>Verdict details</div><ol class='reasons'><li><h4>Seven-day slide</h4><p>Madurai 22K has fallen roughly INR 305 (-2.53%) over the past week, from about INR 12,055 on Dec 8 to INR 11,750 today.</p></li><li><h4>Hawkish Fed</h4><p>January Fed hike odds near 83-85% after last week's hike keep dollar gold near $3,700, down about 4% in a month, pressuring Indian rates.</p></li><li><h4>Stronger rupee</h4><p>The rupee firmed 17 paise to 92.00 today on trade-deal optimism, shaving roughly INR 20-25/g off local 22K quotes.</p></li><li><h4>Physical demand floor</h4><p>Central banks (675t YTD) and wedding-season volumes up 10-15% cap the downside, so the realistic further fall by Dec 17 is only about INR 25-50/g.</p></li><li><h4>Deadline buffer</h4><p>With the Dec 25 deadline still 10 days away, waiting two days carries no scheduling risk, and Dec 17 also brings US PPI plus ECB/BoE decisions.</p></li></ol><div class='save-line'>Waiting until Dec 17 saves ~INR 50 on a INR 15,000 SIP - 1.2821 g vs 1.2766 g today (+0.0055 g).</div><div class='risk-line'>Risk: the saving is marginal (0.43%); a West Asia escalation or a strong MCX bounce could erase it - if 22K prints below INR 11,700 tomorrow morning, buy immediately.</div><div class='note-muted'>Cross-month: if the Fed hikes again in January, 22K could open 2027 near INR 11,500-11,600; deferring any non-urgent, post-deadline purchase to early January is worth considering.</div></section><section class='card section reveal'><div class='section-label'>Price history</div><div class='tabs'><button class='active' data-tab='10d'>10D</button><button data-tab='30d'>30D</button><button data-tab='60d'>60D</button><button data-tab='month'>This month</button><button data-tab='lastmonth'>Last month</button></div><div class='panel show' data-view='10d' style='opacity:1'><svg viewBox='0 0 760 232' width='100%' role='img' aria-label='22K price per gram, 15-18 Dec 2026: today actual, next three days projected'><g stroke='#e5e7eb'><line x1='70' y1='63' x2='740' y2='63'/><line x1='70' y1='105' x2='740' y2='105'/><line x1='70' y1='148' x2='740' y2='148'/></g><g font-size='11' fill='#6b7280' text-anchor='end'><text x='62' y='67'>11,800</text><text x='62' y='109'>11,750</text><text x='62' y='152'>11,700</text></g><line x1='70' y1='190' x2='740' y2='190' stroke='#d1d5db'/><rect x='118' y='105' width='72' height='85' fill='#374151' data-date='15 Dec' data-price='11,750'><title>15 Dec: INR 11,750/g</title></rect><rect x='285' y='126' width='72' height='64' fill='transparent' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' pointer-events='all' data-date='16 Dec' data-price='11,725' data-delta='-INR 25'><title>16 Dec (projected): INR 11,725/g</title></rect><rect x='449' y='145' width='78' height='48' fill='none' stroke='#059669' stroke-width='2' pointer-events='none'/><rect x='452' y='148' width='72' height='42' fill='transparent' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' pointer-events='all' data-date='17 Dec' data-price='11,700' data-delta='-INR 50'><title>17 Dec (projected, best day): INR 11,700/g</title></rect><rect x='619' y='135' width='72' height='55' fill='transparent' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' pointer-events='all' data-date='18 Dec' data-price='11,715' data-delta='-INR 35'><title>18 Dec (projected): INR 11,715/g</title></rect><g font-size='11' fill='#6b7280' text-anchor='middle'><text x='154' y='99'>11,750</text><text x='321' y='120'>11,725</text><text x='488' y='139'>11,700</text><text x='655' y='129'>11,715</text></g><g font-size='11' fill='#6b7280' text-anchor='middle'><text x='154' y='210'>15 Dec</text><text x='321' y='210'>16 Dec</text><text x='488' y='210'>17 Dec</text><text x='655' y='210'>18 Dec</text></g></svg><table class='ht'><thead><tr><th>Date</th><th class='r'>INR / gram</th><th class='r'>Grams for INR 15,000</th><th class='r'>vs today</th><th>Tag</th></tr></thead><tbody><tr><td>15 Dec</td><td class='r'>INR 11,750</td><td class='r'>1.2766 g</td><td class='r'>&mdash;</td><td>Actual</td></tr><tr><td>16 Dec</td><td class='r'>INR 11,725</td><td class='r'>1.2793 g</td><td class='r pos'>-INR 25</td><td>Projected</td></tr><tr style='background:rgba(5,150,105,0.05);'><td>17 Dec</td><td class='r'>INR 11,700</td><td class='r'>1.2821 g</td><td class='r pos'>-INR 50</td><td>Projected &middot; best day</td></tr><tr><td>18 Dec</td><td class='r'>INR 11,715</td><td class='r'>1.2804 g</td><td class='r pos'>-INR 35</td><td>Projected</td></tr></tbody></table><div class='takeaway'>Projection: buying on 17 Dec at ~INR 11,700/g would add ~0.0055 g vs buying today - about INR 50 saved on a INR 15,000 SIP.</div><div class='tiny'>History building - the full 10-day view will populate once 9 more days of data are logged (first log: 15 Dec 2026). Projected values are model estimates (INR 50/day retail downtrend decaying through the week, floored by demand), not quotes.</div></div><div class='panel' data-view='30d'><div class='empty'>History building - full 30-day view will populate once 29 more days of data are logged.</div></div><div class='panel' data-view='60d'><div class='empty'>History building - full 60-day view will populate once 59 more days of data are logged.</div></div><div class='panel' data-view='month'><div class='empty'>History building - the December view will populate as daily prices are logged (first log: 15 Dec 2026).</div></div><div class='panel' data-view='lastmonth'><div class='empty'>No prices were logged for November 2026 - this view will populate in future SIP cycles.</div></div></section><section class='card section reveal'><div class='section-label'>Market signals</div><div class='legend'>Arrows show the expected push on 22K rates: &#9660; cheaper (favours buying) &middot; &#9650; dearer &middot; &#8594; neutral &middot; &#8597; mixed. Colour follows the buy-side convention: cheaper is green.</div><div class='sig-grid'><div class='sig'><div class='sig-name'>International spot gold (COMEX/LBMA)</div><div class='sig-reading'><span style='color:var(--green);'>&#9660;</span> $3,701.43/oz spot; Feb futures $3,713-3,743</div><div class='sig-impact'><strong>Gold impact:</strong> Each 1% fall in dollar gold trims Indian 22K by roughly INR 110-120/g; the current drift supports a INR 11,650-11,800 band this week.</div></div><div class='sig'><div class='sig-name'>US Fed rate expectations</div><div class='sig-reading'><span style='color:var(--green);'>&#9660;</span> January hike odds ~83-85%; two more hikes signalled for 2027</div><div class='sig-impact'><strong>Gold impact:</strong> Hawkish repricing is the single largest drag, worth roughly -2% to -4% on gold near-term (about -INR 250/g on 22K).</div></div><div class='sig'><div class='sig-name'>US 10Y Treasury yield</div><div class='sig-reading'><span style='color:var(--green);'>&#9660;</span> 4.855% (Dec 15 Asian hours); neared 4.90% on Dec 14</div><div class='sig-impact'><strong>Gold impact:</strong> Yields near 4.9% raise the opportunity cost of holding gold, capping any rebound to below roughly INR 11,900/g this week.</div></div><div class='sig'><div class='sig-name'>USD/INR exchange rate</div><div class='sig-reading'><span style='color:var(--green);'>&#9660;</span> 92.00-92.02; rupee firmed 15-17 paise today</div><div class='sig-impact'><strong>Gold impact:</strong> A firmer rupee mechanically cuts the INR gold price by about 0.2% (~INR 25/g) versus a week ago.</div></div><div class='sig'><div class='sig-name'>MCX gold futures</div><div class='sig-reading'><span style='color:var(--red);'>&#8599;</span> INR 126,734-126,755/10g, +0.87% intraday</div><div class='sig-impact'><strong>Gold impact:</strong> Today's +0.87% MCX bounce suggests the retail slide is decelerating, so waiting beyond two days offers little extra saving.</div></div><div class='sig'><div class='sig-name'>Nifty 50 direction</div><div class='sig-reading'><span style='color:var(--muted);'>&#8594;</span> 25,900.60, -30.91 (-0.12%)</div><div class='sig-impact'><strong>Gold impact:</strong> Mild risk-off adds marginal safe-haven demand, too small to move Madurai retail rates by more than a few rupees.</div></div><div class='sig'><div class='sig-name'>Crude oil and India CPI/WPI</div><div class='sig-reading'><span style='color:var(--amber);'>&#8597;</span> CPI 6.17% Nov (above RBI 6% band); WPI 11.92%; crude soft</div><div class='sig-impact'><strong>Gold impact:</strong> High inflation supports hedge demand for gold, but it also raises rate-hike risk that lifts the rupee and pressures prices - net impact roughly neutral +/-0.5%.</div></div><div class='sig'><div class='sig-name'>Central bank gold buying</div><div class='sig-reading'><span style='color:var(--red);'>&#9650;</span> 675t net YTD (+6% y/y); Q3 321t; Poland 140t, China 129t</div><div class='sig-impact'><strong>Gold impact:</strong> Persistent official-sector buying builds a price floor that limits the downside to roughly INR 11,600-11,650/g in the SIP window.</div></div><div class='sig'><div class='sig-name'>India wedding-season jewellery demand</div><div class='sig-reading'><span style='color:var(--red);'>&#9650;</span> Old-gold exchanges ~12.5t in Nov vs ~25t average; 10-15% volume lift expected</div><div class='sig-impact'><strong>Gold impact:</strong> Fresh bridal buying adds a retail premium floor in Tamil Nadu, so any dip below INR 11,700/g is likely to be brief.</div></div><div class='sig'><div class='sig-name'>Geopolitical risk (West Asia)</div><div class='sig-reading'><span style='color:var(--red);'>&#9650;</span> Rising tensions flagged alongside global economic risks</div><div class='sig-impact'><strong>Gold impact:</strong> A flare-up is the main upside risk; it could add 1-2% (INR 120-240/g) to 22K rates within the SIP window.</div></div><div class='sig'><div class='sig-name'>Madurai retail momentum (22K)</div><div class='sig-reading'><span style='color:var(--green);'>&#9660;</span> INR 11,750 today vs 11,775 (Dec 14); -INR 50/day over two sessions</div><div class='sig-impact'><strong>Gold impact:</strong> The steady INR 50/day retail decline is the base case for the next 3 days, tempered by today's MCX bounce.</div></div></div></section><section class='card section reveal'><div class='section-label'>Analyst view</div><div class='q'><div class='q-text'>&#8220;Prices have come down by around 20-25% and by that same proportion the volume has gone up&#8221;</div><div class='q-by'>Saurabh Gadgil, CMD, PNG Jewellers - <a href='https://www.financialexpress.com/business/news/gold-dip-rings-up-sales-for-jewellers/4408869/' target='_blank' rel='noopener'>Financial Express</a> (13 Dec)</div><div class='q-rel'>Why it matters: wedding-season volume surge cushions retail prices from falling further.</div></div><div class='q'><div class='q-text'>&#8220;Fed projections point to two more rate hikes in 2027&#8221;</div><div class='q-by'>Invezz Team - <a href='https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/' target='_blank' rel='noopener'>Invezz</a> (14 Dec)</div><div class='q-rel'>Why it matters: the hawkish Fed path is the key bearish driver for gold this week.</div></div><div class='q'><div class='q-text'>&#8220;Traders put the odds of a January Fed rate rise at 83%&#8221;</div><div class='q-by'>Dario Item - <a href='https://antigua.news/2026/12/15/us-treasury-yield-curve-two-ten-year-spread-fed-january-ppi-november' target='_blank' rel='noopener'>Antigua News</a> (citing Reuters pricing) (15 Dec)</div><div class='q-rel'>Why it matters: a near-certain January hike keeps a lid on any gold rebound before the Dec 25 deadline.</div></div><div class='q'><div class='q-text'>&#8220;MCX gold, silver may slide to Rs 1.23 lakh, Rs 1.44 lakh&#8221;</div><div class='q-by'>Analysts (unnamed desk note) - <a href='https://www.nationpress.com/business/gold-silver-face-key-support-test-on-mcx' target='_blank' rel='noopener'>Nation Press</a> (13 Dec)</div><div class='q-rel'>Why it matters: implies 22K per-gram drifting toward ~INR 11,400-11,600, consistent with a WAIT stance.</div></div><div class='q'><div class='q-text'>&#8220;Higher interest rates remain a headwind for non-yielding gold&#8221;</div><div class='q-by'>Karmanya Sharma - <a href='https://www.businesstoday.in/personal-finance/story/gold-silver-prices-on-december-15-check-latest-rates-in-delhi-mumbai-kolkata-other-cities-573303-2026-12-15' target='_blank' rel='noopener'>Business Today</a> (15 Dec)</div><div class='q-rel'>Why it matters: confirms the rate-driven pressure narrative behind the current price dip.</div></div></section><section class='card section reveal'><div class='section-label'>Source coverage</div><table class='ht'><thead><tr><th>Source</th><th>Timestamp (IST)</th><th>Freshness</th><th>Note</th></tr></thead><tbody><tr><td>Economic Times (ET Online)</td><td>15 Dec, 15:30</td><td>Same-day</td><td>Retailer quotes: Tanishq 11,775 vs Malabar/Kalyan/Joyalukkas 11,725 (Chennai zone)</td></tr><tr><td>Groww gold rates</td><td>15 Dec</td><td>Same-day</td><td>Aggregator fallback, corroborates 11,775</td></tr><tr><td>Times Bull (IBJA)</td><td>15 Dec, 19:10</td><td>Same-day</td><td>IBJA 22K bullion print 11,513/g is wholesale ex-GST, not counted as a disagreement</td></tr><tr><td>Business Today</td><td>15 Dec, 11:17</td><td>Same-day</td><td>MCX gold futures INR 126,734/10g, +0.87%</td></tr><tr><td>The Hindu BusinessLine</td><td>15 Dec, 13:36</td><td>Same-day</td><td>Metros down; MCX ticker 126,755 +1,108</td></tr><tr><td>Gold SIP - Price Log (Google Sheet)</td><td>&mdash;</td><td>Unavailable</td><td>Sheet not found (HTTP 404) - treated as first run; all history views empty</td></tr></tbody></table><div class='tiny'>Stale pages excluded: Groww Madurai (12 Dec), ET India page (12 Dec), Paytm Madurai (Nov), and an internally inconsistent finvedik page; NDTV not used per policy.</div></section><footer class='foot'><div class='section-label' style='margin-bottom:8px;'>Methodology</div><p>Today's Madurai 22K rate is the midpoint of five same-day IST sources (retailer quotes, aggregators, IBJA and MCX prints); Chennai same-state retailer quotes anchor the city estimate as no Madurai page carried a 15-Dec print. Verdicts weigh 11 market signals at MEDIUM confidence. Delta colours follow the buy-side convention: today cheaper than the reference shows green, pricier shows red. Content is informational only and is not investment advice.</p><div class='section-label' style='margin:14px 0 6px;'>Sources</div><p>Economic Times, Groww, Times Bull (IBJA), Business Today, The Hindu BusinessLine, TradingEconomics, Invezz, Antigua News (Reuters/FRED), The Hindu, IBTimes India, Deccan Herald, Business Standard, Financial Express, GOLDINVEST (World Gold Council), Nation Press, OpenPress</p><div class='updated'>Last updated: 2026-12-15T14:11:22+00:00</div></footer></div><div id='pop'></div><noscript><style>.reveal{opacity:1}</style></noscript><script>(function(){var rv=document.querySelectorAll('.reveal');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.06});rv.forEach(function(el,i){el.style.animationDelay=(i*40)+'ms';io.observe(el);});}else{rv.forEach(function(el){el.classList.add('in');});}var dpc=document.querySelectorAll('[data-count]');function eo(t){return 1-Math.pow(1-t,3);}dpc.forEach(function(el){var tg=parseFloat(el.getAttribute('data-count'));var pre=el.getAttribute('data-prefix')||'';var suf=el.getAttribute('data-suffix')||'';var dl=el.getAttribute('data-fmt')==='delta';function fm(v){if(dl){return (v<0?'-':'')+pre+Math.abs(Math.round(v)).toLocaleString('en-IN')+suf;}return pre+Math.round(v).toLocaleString('en-IN')+suf;}var s=null;function st(ts){if(s===null)s=ts;var k=Math.min((ts-s)/800,1);el.textContent=fm(tg*eo(k));if(k<1){requestAnimationFrame(st);}}requestAnimationFrame(st);});var tabs=document.querySelectorAll('.tabs button'),panels=document.querySelectorAll('.panel');tabs.forEach(function(b){b.addEventListener('click',function(){if(b.classList.contains('active')){return;}tabs.forEach(function(x){x.classList.remove('active');});b.classList.add('active');var cur=null,nxt=null;panels.forEach(function(p){if(p.classList.contains('show')){cur=p;}if(p.getAttribute('data-view')===b.getAttribute('data-tab')){nxt=p;}});if(!nxt||nxt===cur){return;}if(cur){cur.style.opacity='0';setTimeout(function(){cur.classList.remove('show');nxt.classList.add('show');requestAnimationFrame(function(){requestAnimationFrame(function(){nxt.style.opacity='1';});});},180);}else{nxt.classList.add('show');requestAnimationFrame(function(){requestAnimationFrame(function(){nxt.style.opacity='1';});});}});});var pop=document.getElementById('pop');document.querySelectorAll('rect[data-date]').forEach(function(r){r.addEventListener('mousemove',function(e){var dl=r.getAttribute('data-delta');pop.innerHTML='<strong>'+r.getAttribute('data-date')+'</strong>: INR '+r.getAttribute('data-price')+'/g'+(dl?' ('+dl+' vs today)':' (today)');pop.style.left=(e.clientX+14)+'px';pop.style.top=(e.clientY-36)+'px';pop.style.opacity='1';});r.addEventListener('mouseleave',function(){pop.style.opacity='0';});});})();</script></body></html>
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Madurai Gold SIP Dashboard</title>
+<style>
+:root{--bg:#ffffff;--surface:#fafafa;--border:#e5e7eb;--border-hover:#d1d5db;--text:#111827;--muted:#6b7280;--green:#059669;--red:#dc2626;--amber:#d97706}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);max-width:960px;margin:0 auto;padding:24px 16px 48px;line-height:1.45}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:20px;transition:border-color 150ms ease,transform 150ms ease,box-shadow 150ms ease}
+.card:hover{border-color:var(--border-hover);transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,0.04)}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.span2{grid-column:span 2}
+.bento>.card{animation:fadeSlideUp .4s ease backwards}
+.bento>.card:nth-child(2){animation-delay:40ms}
+.bento>.card:nth-child(3){animation-delay:80ms}
+.bento>.card:nth-child(4){animation-delay:120ms}
+.bento>.card:nth-child(5){animation-delay:160ms}
+.bento>.card:nth-child(6){animation-delay:200ms}
+@keyframes fadeSlideUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.chip{display:inline-flex;align-items:center;height:28px;padding:4px 12px;border-radius:8px;font-size:13px;font-weight:600;color:#ffffff;animation:popIn .45s cubic-bezier(.34,1.56,.64,1) backwards}
+.chip-wait{animation-delay:260ms}
+.chip-conf{animation-delay:320ms}
+@keyframes popIn{0%{transform:scale(.9);opacity:0}100%{transform:scale(1);opacity:1}}
+.sub{font-size:13px;color:var(--muted);margin-bottom:8px}
+.big{font-size:44px;font-weight:700;letter-spacing:-1.5px;line-height:1.1}
+.unit{font-size:15px;color:var(--muted);font-weight:500}
+.mid{font-size:24px;font-weight:700;letter-spacing:-.5px;line-height:1.2}
+.tiny{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.5}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-right:6px;vertical-align:middle}
+.label{font-size:12px;font-weight:700;letter-spacing:1.2px;color:var(--muted);margin-bottom:12px}
+.section{margin-top:8px}
+.js .reveal{opacity:0;transition:opacity .45s ease}
+.js .reveal.in{opacity:1}
+.seg{display:inline-flex;background:#f3f4f6;padding:4px;border-radius:8px;gap:2px;margin-bottom:16px;flex-wrap:wrap}
+.seg button{padding:8px 16px;border:none;background:transparent;border-radius:6px;cursor:pointer;font-size:13px;color:var(--muted);font-family:inherit;transition:all 150ms ease}
+.seg button:hover{background:rgba(255,255,255,0.5)}
+.seg button.active{background:#ffffff;box-shadow:0 1px 3px rgba(0,0,0,0.08);color:#111827;font-weight:600}
+.panel{display:none}
+.panel.active{display:block;animation:fadeIn 200ms ease}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.chartwrap{margin:0 0 12px}
+.chartwrap svg{display:block;width:100%;height:auto}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{text-align:left;font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:var(--muted);font-weight:600;border-bottom:1px solid var(--border);padding:8px}
+.tbl td{padding:8px;border-bottom:1px solid var(--border);vertical-align:top}
+.tbl tr:last-child td{border-bottom:none}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.pos{color:var(--green);font-weight:600}
+.takeaway{font-size:13px;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:8px 12px;margin-top:12px;line-height:1.5}
+.empty{border:1px dashed var(--border-hover);border-radius:8px;padding:24px;text-align:center;color:var(--muted);font-size:13px;margin:8px 0 12px}
+.sig-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sig{border:1px solid var(--border);border-radius:8px;padding:16px;background:var(--bg);transition:border-color 150ms ease,transform 150ms ease,box-shadow 150ms ease}
+.sig:hover{border-color:var(--border-hover);transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,0.04)}
+.sig-name{font-size:12px;color:var(--muted);letter-spacing:.8px;margin-bottom:6px}
+.sig-read{font-size:15px;font-weight:600;line-height:1.4}
+.arr{font-weight:700;margin-right:4px}
+.sig-imp{font-size:13px;color:#374151;margin-top:8px;line-height:1.5}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.quote{border:1px solid var(--border);border-radius:8px;padding:16px;background:var(--bg);transition:border-color 150ms ease}
+.quote:hover{border-color:var(--border-hover)}
+.qtext{font-size:15px;line-height:1.5}
+.qby{font-size:12px;color:var(--muted);margin-top:8px}
+.qby a{color:#111827;text-decoration:underline}
+.ritem{margin-bottom:12px}
+.ri-h{font-size:15px;font-weight:700}
+.ri-s{font-size:14px;color:var(--muted);margin-top:2px;line-height:1.5}
+.save-line{font-size:14px;font-weight:600;color:var(--green);background:rgba(5,150,105,0.06);border:1px solid rgba(5,150,105,0.3);border-radius:8px;padding:10px 12px;margin:12px 0;line-height:1.5}
+#chartTip{position:fixed;display:none;background:#111827;color:#ffffff;font-size:12px;padding:6px 10px;border-radius:6px;pointer-events:none;z-index:99;max-width:280px}
+@media(max-width:900px){.bento{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.bento{grid-template-columns:1fr}.span2{grid-column:span 1}.big{font-size:36px}.sig-grid,.quotes{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+<div class='bento'>
+<div class='card span2'>
+<div class='sub'>Today's 22K gold price - Madurai</div>
+<div><span class='big' data-count='11725' data-prefix='INR '>INR 11,725</span> <span class='unit'>/ gram (22K)</span></div>
+<div class='tiny' style='margin-top:12px'><span class='dot'></span>Live - retail board rate ex-GST and making charges; same-day quotes span INR 11,617-11,775/g</div>
+<div class='tiny'>Retailer median (Malabar / Joyalukkas TN / Tanishq) via Economic Times, Business Today and GoodReturns - 16 Dec 2026, 13:19 IST</div>
+</div>
+<div class='card span2'>
+<div class='sub'>Verdict</div>
+<div style='display:flex;gap:8px;flex-wrap:wrap'>
+<span class='chip chip-wait' style='background:var(--red)'>WAIT</span>
+<span class='chip chip-conf' style='background:var(--amber)'>Confidence: MEDIUM</span>
+</div>
+<div style='font-size:14px;margin-top:12px'>Wait for 19 Dec - downtrend and a hawkish Fed point about INR 45/g lower within the window.</div>
+</div>
+<div class='card'>
+<div class='sub'>vs Yesterday</div>
+<div class='mid' style='color:var(--green)'><span data-count='-15'>-15</span> <span style='font-size:13px;font-weight:500;color:var(--muted)'>INR/g</span></div>
+<div class='tiny'>-0.13% vs INR 11,740 on 15 Dec - today is cheaper</div>
+</div>
+<div class='card'>
+<div class='sub'>vs Last Week</div>
+<div class='mid' style='color:var(--green)'><span data-count='-54'>-54</span> <span style='font-size:13px;font-weight:500;color:var(--muted)'>INR/g</span></div>
+<div class='tiny'>-0.46% vs INR 11,779 on 12 Dec - today is cheaper</div>
+</div>
+<div class='card'>
+<div class='sub'>SIP window</div>
+<div class='mid'><span data-count='9'>9</span> days left</div>
+<div class='tiny'>Deadline: 25 Dec (window 16-25 Dec)</div>
+</div>
+<div class='card'>
+<div class='sub'>Best day</div>
+<div class='mid'>19 Dec</div>
+<div class='tiny' style='color:var(--green)'>Save ~INR 58 (~0.005 g)</div>
+</div>
+</div>
+<div class='card reveal section'>
+<div class='label'>VERDICT DETAILS</div>
+<div class='ritem'><div class='ri-h'>1. Hawkish Fed</div><div class='ri-s'>The Fed hiked 25 bp to 4.00-4.25% on Dec 9 and now projects two 2027 hikes with &gt;80% market odds of a January hike, keeping the dollar at a 21-month high and spot gold below $3,700.</div></div>
+<div class='ritem'><div class='ri-h'>2. Momentum down</div><div class='ri-s'>Third straight daily decline (Tanishq -INR 15/g to 11,760; MCX -0.6% to INR 1,26,394/10 g), and today's INR 11,725/g ranks last (10th of 10) among projected window days.</div></div>
+<div class='ritem'><div class='ri-h'>3. Weekend cheaper</div><div class='ri-s'>The projected Dec 19-20 carried rate of INR 11,680/g is INR 45/g (0.38%) below today, worth about INR 58 on a INR 15,000 SIP; the full best-to-worst spread across the window is only about INR 45-57.</div></div>
+<div class='ritem'><div class='ri-h'>4. Rupee cushions</div><div class='ri-s'>USD/INR settled 12 paise weaker at 92.11 after Tuesday's 9-month-high 91.99, so INR boards fall more slowly than dollar spot, limiting the waiting edge.</div></div>
+<div class='ritem'><div class='ri-h'>5. Demand floor</div><div class='ri-s'>Jewellers report the 20-25% price dip has lifted volumes by a similar proportion (PNG Jewellers) and central banks bought 140 tonnes in three months, both capping how much cheaper gold can get before Dec 25.</div></div>
+<div class='save-line'>WAIT upside: buying Sat 19 Dec at INR 11,680/g gets a INR 15,000 SIP 1.2842 g vs 1.2793 g today - about INR 58 saved.</div>
+<div class='tiny'>If you cannot wait: buying today is still ~INR 490/g (4.0%) cheaper than mid-November and only ~0.4% above the best projected day - treat WAIT as an optimisation, not a risk warning.</div>
+<div class='tiny'>Cross-month: January opens with &gt;80% odds of another Fed hike, so early January could be marginally cheaper, but peak wedding-season premiums from mid-January may claw that back; keep the January SIP unchanged.</div>
+</div>
+<div class='card reveal section'>
+<div class='label'>PRICE HISTORY</div>
+<div class='tiny' style='margin:-6px 0 12px'>22K board rate, INR per gram ex-GST - Madurai. First run: no logged history yet (the price-log sheet could not be read this run), so deltas use published anchors; charts fill as daily rates are recorded.</div>
+<div class='seg' role='tablist'>
+<button type='button' class='active' data-view='10d'>10D</button>
+<button type='button' data-view='30d'>30D</button>
+<button type='button' data-view='60d'>60D</button>
+<button type='button' data-view='month'>This month</button>
+<button type='button' data-view='lastmonth'>Last month</button>
+</div>
+<div class='panel active' id='view-10d'>
+<div class='tiny' style='margin:0 0 8px'>Last 10 days - today's live rate plus near-term projections (no actual days logged yet).</div>
+<div class='chartwrap'>
+<svg viewBox='0 0 640 190' role='img' aria-label='10 day view: 22K gold, INR per gram'>
+<line x1='50' y1='45' x2='620' y2='45' stroke='#e5e7eb'/>
+<line x1='50' y1='80' x2='620' y2='80' stroke='#e5e7eb'/>
+<line x1='50' y1='115' x2='620' y2='115' stroke='#e5e7eb'/>
+<text x='44' y='49' text-anchor='end' font-size='10' fill='#6b7280'>11,750</text>
+<text x='44' y='84' text-anchor='end' font-size='10' fill='#6b7280'>11,700</text>
+<text x='44' y='119' text-anchor='end' font-size='10' fill='#6b7280'>11,650</text>
+<rect x='85' y='62.5' width='72' height='87.5' fill='#374151' data-tip='16 Dec - INR 11,725/g (today, live)'><title>16 Dec: INR 11,725/g</title></rect>
+<rect x='228' y='76.5' width='72' height='73.5' fill='#ffffff' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' data-tip='17 Dec - INR 11,705/g (vs today -INR 20, -0.17%)'><title>17 Dec: INR 11,705/g</title></rect>
+<rect x='370' y='87' width='72' height='63' fill='#ffffff' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' data-tip='18 Dec - INR 11,690/g (vs today -INR 35, -0.30%)'><title>18 Dec: INR 11,690/g</title></rect>
+<rect x='513' y='94' width='72' height='56' fill='#ffffff' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' data-tip='19 Dec - INR 11,680/g (best; vs today -INR 45, -0.38%)'><title>19 Dec: INR 11,680/g</title></rect>
+<rect x='511' y='92' width='76' height='60' fill='none' stroke='#059669' stroke-width='2' pointer-events='none'/>
+<line x1='50' y1='150' x2='620' y2='150' stroke='#e5e7eb'/>
+<text x='121' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>16 Dec</text>
+<text x='264' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>17 Dec</text>
+<text x='406' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>18 Dec</text>
+<text x='549' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>19 Dec</text>
+</svg>
+</div>
+<table class='tbl'>
+<thead><tr><th>Date</th><th>INR/g (22K)</th><th>Grams for INR 15,000</th><th>vs today</th><th>Tag</th></tr></thead>
+<tbody>
+<tr><td>Wed 16 Dec</td><td class='num'>11,725</td><td class='num'>1.2793 g</td><td class='num' style='color:var(--muted)'>-</td><td>Actual (live)</td></tr>
+<tr><td>Thu 17 Dec</td><td class='num'>11,705</td><td class='num'>1.2815 g</td><td class='num pos'>-20</td><td>Projected</td></tr>
+<tr><td>Fri 18 Dec</td><td class='num'>11,690</td><td class='num'>1.2831 g</td><td class='num pos'>-35</td><td>Projected</td></tr>
+<tr><td>Sat 19 Dec</td><td class='num'>11,680</td><td class='num'>1.2842 g</td><td class='num pos'>-45</td><td>Projected - best day</td></tr>
+</tbody>
+</table>
+<div class='takeaway'>Best projected day 19 Dec at INR 11,680/g sits INR 45/g (0.38%) below today - worth ~INR 58 (+0.005 g) on a INR 15,000 SIP.</div>
+</div>
+<div class='panel' id='view-30d'><div class='empty'>History building - the full 30-day view will populate once more days of data are logged.</div></div>
+<div class='panel' id='view-60d'><div class='empty'>History building - the full 60-day view will populate once more days of data are logged.</div></div>
+<div class='panel' id='view-month'>
+<div class='tiny' style='margin:0 0 8px'>No logged December history yet - showing the SIP-window projection for 16-25 Dec (16 Dec is the live actual; weekend boards carry Friday's close).</div>
+<div class='chartwrap'>
+<svg viewBox='0 0 640 190' role='img' aria-label='This month view: SIP window projection, 22K gold, INR per gram'>
+<line x1='50' y1='45' x2='620' y2='45' stroke='#e5e7eb'/>
+<line x1='50' y1='80' x2='620' y2='80' stroke='#e5e7eb'/>
+<line x1='50' y1='115' x2='620' y2='115' stroke='#e5e7eb'/>
+<text x='44' y='49' text-anchor='end' font-size='10' fill='#6b7280'>11,750</text>
+<text x='44' y='84' text-anchor='end' font-size='10' fill='#6b7280'>11,700</text>
+<text x='44' y='119' text-anchor='end' font-size='10' fill='#6b7280'>11,650</text>
+<rect x='60' y='62.5' width='36' height='87.5' fill='#374151' data-tip='16 Dec - INR 11,725/g (today, live)'><title>16 Dec: INR 11,725/g</title></rect>
+<rect x='117' y='76.5' width='36' height='73.5' fill='#ffffff' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' data-tip='17 Dec - INR 11,705/g (vs today -INR 20, -0.17%)'><title>17 Dec: INR 11,705/g</title></rect>
+<rect x='174' y='87' width='36' height='63' fill='#ffffff' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' data-tip='18 Dec - INR 11,690/g (vs today -INR 35, -0.30%)'><title>18 Dec: INR 11,690/g</title></rect>
+<rect x='231' y='94' width='36' height='56' fill='#ffffff' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' data-tip='19 Dec - INR 11,680/g (best; vs today -INR 45, -0.38%)'><title>19 Dec: INR 11,680/g</title></rect>
+<rect x='288' y='94' width='36' height='56' fill='#ffffff' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' data-tip='20 Dec - INR 11,680/g (best; vs today -INR 45, -0.38%)'><title>20 Dec: INR 11,680/g</title></rect>
+<rect x='345' y='87' width='36' height='63' fill='#ffffff' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' data-tip='21 Dec - INR 11,690/g (vs today -INR 35, -0.30%)'><title>21 Dec: INR 11,690/g</title></rect>
+<rect x='402' y='80' width='36' height='70' fill='#ffffff' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' data-tip='22 Dec - INR 11,700/g (vs today -INR 25, -0.21%)'><title>22 Dec: INR 11,700/g</title></rect>
+<rect x='459' y='73' width='36' height='77' fill='#ffffff' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' data-tip='23 Dec - INR 11,710/g (vs today -INR 15, -0.13%)'><title>23 Dec: INR 11,710/g</title></rect>
+<rect x='516' y='69.5' width='36' height='80.5' fill='#ffffff' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' data-tip='24 Dec - INR 11,715/g (vs today -INR 10, -0.09%)'><title>24 Dec: INR 11,715/g</title></rect>
+<rect x='573' y='69.5' width='36' height='80.5' fill='#ffffff' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='4 3' data-tip='25 Dec - INR 11,715/g (deadline; vs today -INR 10, -0.09%)'><title>25 Dec: INR 11,715/g</title></rect>
+<rect x='229' y='92' width='40' height='60' fill='none' stroke='#059669' stroke-width='2' pointer-events='none'/>
+<rect x='286' y='92' width='40' height='60' fill='none' stroke='#059669' stroke-width='2' pointer-events='none'/>
+<line x1='50' y1='150' x2='620' y2='150' stroke='#e5e7eb'/>
+<text x='78' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>16</text>
+<text x='135' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>17</text>
+<text x='192' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>18</text>
+<text x='249' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>19</text>
+<text x='306' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>20</text>
+<text x='363' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>21</text>
+<text x='420' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>22</text>
+<text x='477' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>23</text>
+<text x='534' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>24</text>
+<text x='591' y='168' text-anchor='middle' font-size='10' fill='#6b7280'>25</text>
+</svg>
+</div>
+<table class='tbl'>
+<thead><tr><th>Date</th><th>INR/g (22K)</th><th>Grams for INR 15,000</th><th>vs today</th><th>Tag</th></tr></thead>
+<tbody>
+<tr><td>Wed 16 Dec</td><td class='num'>11,725</td><td class='num'>1.2793 g</td><td class='num' style='color:var(--muted)'>-</td><td>Actual (live)</td></tr>
+<tr><td>Thu 17 Dec</td><td class='num'>11,705</td><td class='num'>1.2815 g</td><td class='num pos'>-20</td><td>Projected</td></tr>
+<tr><td>Fri 18 Dec</td><td class='num'>11,690</td><td class='num'>1.2831 g</td><td class='num pos'>-35</td><td>Projected</td></tr>
+<tr><td>Sat 19 Dec</td><td class='num'>11,680</td><td class='num'>1.2842 g</td><td class='num pos'>-45</td><td>Projected - best</td></tr>
+<tr><td>Sun 20 Dec</td><td class='num'>11,680</td><td class='num'>1.2842 g</td><td class='num pos'>-45</td><td>Projected - best</td></tr>
+<tr><td>Mon 21 Dec</td><td class='num'>11,690</td><td class='num'>1.2831 g</td><td class='num pos'>-35</td><td>Projected</td></tr>
+<tr><td>Tue 22 Dec</td><td class='num'>11,700</td><td class='num'>1.2821 g</td><td class='num pos'>-25</td><td>Projected</td></tr>
+<tr><td>Wed 23 Dec</td><td class='num'>11,710</td><td class='num'>1.2810 g</td><td class='num pos'>-15</td><td>Projected</td></tr>
+<tr><td>Thu 24 Dec</td><td class='num'>11,715</td><td class='num'>1.2805 g</td><td class='num pos'>-10</td><td>Projected</td></tr>
+<tr><td>Fri 25 Dec</td><td class='num'>11,715</td><td class='num'>1.2805 g</td><td class='num pos'>-10</td><td>Projected - deadline</td></tr>
+</tbody>
+</table>
+<div class='takeaway'>The whole window trades within ~INR 45/g (0.38%): 19-20 Dec is the projected low and today the projected high - waiting until the weekend saves ~INR 58 (+0.005 g) on a INR 15,000 SIP.</div>
+</div>
+<div class='panel' id='view-lastmonth'><div class='empty'>History building - no rates were logged for last month; views fill as daily logging continues.</div></div>
+</div>
+<div class='card reveal section'>
+<div class='label'>MARKET SIGNALS</div>
+<div class='tiny' style='margin:-6px 0 12px'>Arrow = direction for gold prices: green = cheaper ahead (favours waiting), red = dearer ahead (favours buying sooner), amber = mixed.</div>
+<div class='sig-grid'>
+<div class='sig'><div class='sig-name'>US FED RATE PATH</div><div class='sig-read'><span class='arr' style='color:var(--green)'>&darr;</span>Fed funds 4.00-4.25% after the 25 bp Dec 9 hike; &gt;80% odds of a January hike</div><div class='sig-imp'><strong>Gold impact:</strong> Strongly bearish - each hawkish print can knock roughly another 0.5-1% off 22K retail before the Dec 25 deadline.</div></div>
+<div class='sig'><div class='sig-name'>INTERNATIONAL SPOT GOLD</div><div class='sig-read'><span class='arr' style='color:var(--green)'>&darr;</span>Spot $3,683.63/oz on Dec 16 (-0.55% d/d), below the $3,700 support</div><div class='sig-imp'><strong>Gold impact:</strong> Falling dollar spot feeds into MCX, worth roughly INR 100-150 per 10 g on trend days before retail markups.</div></div>
+<div class='sig'><div class='sig-name'>US DOLLAR</div><div class='sig-read'><span class='arr' style='color:var(--green)'>&darr;</span>Steady near a 21-month high</div><div class='sig-imp'><strong>Gold impact:</strong> Bearish for dollar-priced gold; for Indian buyers the effect is diluted because the rupee leg is counted separately.</div></div>
+<div class='sig'><div class='sig-name'>US 10-YEAR TREASURY YIELD</div><div class='sig-read'><span class='arr' style='color:var(--green)'>&darr;</span>4.84% (flat Dec 16), down from 5.01% on Dec 8; real yield 2.78%</div><div class='sig-imp'><strong>Gold impact:</strong> Mildly bearish - a 4.8% risk-free yield keeps non-yielding gold expensive to hold despite the yield pullback.</div></div>
+<div class='sig'><div class='sig-name'>USD/INR</div><div class='sig-read'><span class='arr' style='color:var(--red)'>&uarr;</span>Rupee settled 12 paise weaker at 92.11 (provisional)</div><div class='sig-imp'><strong>Gold impact:</strong> Bullish for rupee gold - each 10-paise INR weakening adds roughly 0.11% to local boards, cushioning the global slide.</div></div>
+<div class='sig'><div class='sig-name'>NIFTY 50 / INDIAN EQUITIES</div><div class='sig-read'><span class='arr' style='color:var(--amber)'>&rarr;</span>Nifty 25,666.70 (-0.90%); Sensex -923 pts; second straight down day</div><div class='sig-imp'><strong>Gold impact:</strong> Mildly bullish via risk-off bids, but because the equity fall is rate-driven the net gold effect stays negative.</div></div>
+<div class='sig'><div class='sig-name'>MCX GOLD FUTURES</div><div class='sig-read'><span class='arr' style='color:var(--green)'>&darr;</span>INR 1,25,799-1,26,394 per 10 g (-0.6% to -1.07%); third straight decline</div><div class='sig-imp'><strong>Gold impact:</strong> Directly bearish - MCX anchors tomorrow's retail board, so a further 1% futures fall maps to roughly INR 11-12 per gram on 22K boards.</div></div>
+<div class='sig'><div class='sig-name'>INDIA CPI / WPI</div><div class='sig-read'><span class='arr' style='color:var(--amber)'>&rarr;</span>November CPI 6.17% y/y (second month above the 6% band); WPI 11.92%</div><div class='sig-imp'><strong>Gold impact:</strong> Structurally bullish as an inflation hedge, but sticky inflation keeps policy tight, so the near-term rate headwind dominates.</div></div>
+<div class='sig'><div class='sig-name'>CENTRAL BANK GOLD BUYING</div><div class='sig-read'><span class='arr' style='color:var(--red)'>&uarr;</span>140 tonnes bought in three months, led by Poland and China</div><div class='sig-imp'><strong>Gold impact:</strong> Bullish floor - persistent official-sector demand limits how far the Fed-driven correction can run before Dec 25.</div></div>
+<div class='sig'><div class='sig-name'>WEDDING-SEASON DEMAND</div><div class='sig-read'><span class='arr' style='color:var(--red)'>&uarr;</span>Prices 20-25% below the January peak are reviving store volumes; buyers shifting to 18K</div><div class='sig-imp'><strong>Gold impact:</strong> Bullish for retail premiums - the volume revival supports second-half-window boards even if bullion stays soft.</div></div>
+<div class='sig'><div class='sig-name'>WEST ASIA GEOPOLITICS</div><div class='sig-read'><span class='arr' style='color:var(--red)'>&uarr;</span>Five tankers mined/on fire in the Strait of Hormuz since Monday; Houthi attacks continue</div><div class='sig-imp'><strong>Gold impact:</strong> Bullish tail risk - an escalation could spike gold 1-2% within days and is the main upside scenario against a WAIT call.</div></div>
+<div class='sig'><div class='sig-name'>INDIA-US TRADE DEAL / FLOWS</div><div class='sig-read'><span class='arr' style='color:var(--green)'>&darr;</span>Interim trade-deal talks concluded; FPI inflows limited today's rupee slide</div><div class='sig-imp'><strong>Gold impact:</strong> Mildly bearish for local gold - a firmer rupee subtracts from dollar-gold moves in INR boards.</div></div>
+</div>
+</div>
+<div class='card reveal section'>
+<div class='label'>ANALYST VIEW</div>
+<div class='quotes'>
+<div class='quote'><div class='qtext'>&ldquo;The prospect of further rate hikes from the Fed is the big factor weighing on gold.&rdquo;</div><div class='qby'>Kyle Rodda, Capital.com - <a href='https://www.thehindubusinessline.com/markets/gold/gold-slips-on-fed-rate-hike-bets/article71820763.ece' target='_blank' rel='noopener'>The Hindu BusinessLine</a></div></div>
+<div class='quote'><div class='qtext'>&ldquo;Gold struggles to sustain gains despite easing real yields, as dollar strength and expectations of further Fed rate hikes threaten critical support at $3,700.&rdquo;</div><div class='qby'>Christopher Lewis, FXEmpire - <a href='https://www.fxempire.com/forecasts/article/gold-faces-3700-breakdown-risk-after-fed-signals-more-hikes-1652112' target='_blank' rel='noopener'>FXEmpire</a></div></div>
+<div class='quote'><div class='qtext'>&ldquo;Bullion gives up previous session's gains as persistent US inflation weighs on sentiment&rdquo;</div><div class='qby'>Moneycontrol News, editorial desk - <a href='https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14104932.html' target='_blank' rel='noopener'>Moneycontrol</a></div></div>
+<div class='quote'><div class='qtext'>&ldquo;Prices have come down by around 20-25% and by that same proportion the volume has gone up.&rdquo;</div><div class='qby'>Saurabh Gadgil, CMD, PNG Jewellers - <a href='https://www.financialexpress.com/business/news/gold-dip-rings-up-sales-for-jewellers/4408869/' target='_blank' rel='noopener'>Financial Express</a></div></div>
+</div>
+</div>
+<div class='card reveal section'>
+<div class='label'>METHODOLOGY</div>
+<p style='font-size:12px;color:var(--muted);line-height:1.6'>Madurai 22K is the median of same-day Malabar, Joyalukkas (TN) and Tanishq retailer boards (ex-GST, ex-making charges), anchored to the Chennai/Tamil Nadu cluster. Projections blend momentum, the Fed path and demand floors and are estimates, not guarantees (confidence: MEDIUM). Deltas use published same-city anchors; green means today is cheaper than the reference, red means pricier. Informational only - not investment advice; confirm the board rate with your jeweller.</p>
+<p style='font-size:11px;color:var(--muted);margin-top:8px'>Coverage: 5 same-day rate sources; 12 market signals from same-day or last-4-day reporting; 4 attributed analyst quotes; no sheet history this run, so deltas use published anchors.</p>
+<div class='label' style='margin-top:16px'>SOURCES</div>
+<div style='font-size:12px;color:var(--muted);line-height:1.6'>Business Today, Economic Times, GoodReturns via Times Now, IBJA 916 tracker, Deccan Chronicle, TradingEconomics, The Hindu BusinessLine (Reuters), CNBC, FRED, The Sen Times (PTI), Business Standard, Times of India (MOSPI), Financial Express, FXEmpire, Moneycontrol, US Money Reserve, FinScans, NDTV Profit</div>
+<div style='text-align:right;font-size:11px;color:var(--muted);margin-top:16px'>Last updated: 2026-12-16T14:16:28Z</div>
+</div>
+<div id='chartTip'></div>
+<script>
+(function(){
+var btns=document.querySelectorAll('.seg button');
+btns.forEach(function(b){
+b.addEventListener('click',function(){
+btns.forEach(function(x){x.classList.remove('active');});
+b.classList.add('active');
+document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('active');});
+var v=document.getElementById('view-'+b.getAttribute('data-view'));
+if(v){v.classList.add('active');}
+});
+});
+document.querySelectorAll('[data-count]').forEach(function(el){
+var target=parseFloat(el.getAttribute('data-count'))||0;
+var prefix=el.getAttribute('data-prefix')||'';
+var t0=null;
+function fmt(v){return prefix+Math.round(v).toLocaleString('en-IN');}
+function step(ts){
+if(t0===null){t0=ts;}
+var p=Math.min((ts-t0)/800,1);
+p=1-Math.pow(1-p,3);
+el.textContent=fmt(target*p);
+if(p<1){requestAnimationFrame(step);}
+}
+requestAnimationFrame(step);
+});
+var tip=document.getElementById('chartTip');
+document.querySelectorAll('rect[data-tip]').forEach(function(r){
+r.addEventListener('mousemove',function(e){
+tip.textContent=r.getAttribute('data-tip');
+tip.style.display='block';
+tip.style.left=Math.min(e.clientX+14,window.innerWidth-220)+'px';
+tip.style.top=(e.clientY-36)+'px';
+});
+r.addEventListener('mouseleave',function(){tip.style.display='none';});
+});
+if('IntersectionObserver' in window){
+var io=new IntersectionObserver(function(entries){
+entries.forEach(function(en){
+if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+});
+},{threshold:0.06});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+}else{
+document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+}
+})();
+</script>
+</body>
+</html>
